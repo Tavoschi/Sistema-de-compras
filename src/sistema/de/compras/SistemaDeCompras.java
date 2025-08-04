@@ -21,9 +21,6 @@ public class SistemaDeCompras {
         System.out.println(" \n Digite o numero do que voce deseja");
         menuOpcao = sc.nextInt();
         pedido = 0.0;
-                
-       
-       
         resp = "Sim";
       
  do { 
